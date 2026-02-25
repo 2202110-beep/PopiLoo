@@ -1,0 +1,22 @@
+# Python / Django
+backend/.venv/
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/*.pyc
+backend/.env
+backend/db.sqlite3
+.env
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Mobile
+mobile/node_modules/
+mobile/.expo/
+
+# OS
+.DS_Store
+Thumbs.db

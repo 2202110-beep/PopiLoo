@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "LOO",
+    "slug": "loo-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": { "image": "./assets/splash.png", "backgroundColor": "#1a1a2e" },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "mx.looapp.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "LOO necesita tu ubicación para mostrarte baños cercanos.",
+        "NSCameraUsageDescription": "LOO necesita la cámara para escanear códigos QR."
+      }
+    },
+    "android": {
+      "adaptiveIcon": { "foregroundImage": "./assets/adaptive-icon.png", "backgroundColor": "#1a1a2e" },
+      "package": "mx.looapp.app",
+      "permissions": ["ACCESS_FINE_LOCATION", "CAMERA"],
+      "config": {
+        "googleMaps": {
+          "apiKey": "TU_GOOGLE_MAPS_API_KEY"
+        }
+      }
+    },
+    "plugins": ["expo-location", "expo-camera"]
+  }
+}
